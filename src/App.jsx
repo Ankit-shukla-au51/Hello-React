@@ -9,6 +9,7 @@ function App() {
   return (
     <>
      <h1>Hello React</h1>
+     <p>Welcome to my first React application.</p>
     </>
   )
 }
